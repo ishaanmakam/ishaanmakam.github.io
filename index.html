@@ -67,6 +67,9 @@
   .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
   .chip{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:26px 28px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,border-color .25s}
   .chip.wide{grid-column:1/-1}
+  #projects .sub{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--copper-2);margin:34px 0 14px;display:flex;align-items:center;gap:14px}
+  #projects .sub::after{content:"";flex:1;height:1px;background:var(--line)}
+  #projects .grid+.sub{margin-top:44px}
   .chip::before,.chip::after{content:"";position:absolute;top:18px;bottom:18px;width:6px;background:repeating-linear-gradient(to bottom,var(--copper) 0 8px,transparent 8px 20px);opacity:.7}
   .chip::before{left:-7px;border-radius:2px 0 0 2px}.chip::after{right:-7px;border-radius:0 2px 2px 0}
   .chip:hover{transform:translateY(-3px);border-color:var(--copper)}
@@ -144,7 +147,7 @@
   <header class="hero">
     <div>
       <h1><span>Ishaan</span><span>Makam</span></h1>
-      <p class="lede">I design boards, build rockets, and write the software that runs them. <b>I plan to double major in Electrical &amp; computer engineering</b> and <b>applied &amp; computational mathematical sciences</b> at the University of Washington.</p>
+      <p class="lede">I design boards, build rockets, and write the software that runs them. <b>I plan to double major in electrical &amp; computer engineering</b> and <b>applied &amp; computational mathematical sciences</b> at the University of Washington.</p>
       <ul class="facts">
         <li><b data-count="15000" data-prefix="$">$0</b>T-Mobile Changemaker grand prize, TerraCan</li>
         <li><b data-count="3" data-suffix="rd of 191">0</b>MIT IEEE URTC, published sole author</li>
@@ -186,6 +189,7 @@
 
   <section id="projects">
     <div class="head"><h2>Projects</h2><p>Hardware first. Software when the hardware needs it.</p></div>
+    <h3 class="sub">Hardware</h3>
     <div class="grid">
       <article class="chip wide"><svg class="pulse"><rect x="1" y="1" width="calc(100% - 2px)" height="calc(100% - 2px)" rx="10"/></svg>
         <div class="top"><div><h3>TerraCan</h3><p class="kind">Camera module and CNN that flags wrong-bin waste in real time</p></div><span class="award">$15,000 T-Mobile grand prize</span></div>
@@ -209,6 +213,17 @@
         <p class="stack">Onshape, ESP32, OpenRocket, CNC, lathe, carbon fiber layup</p>
         <div class="links"><a href="https://cad.onshape.com/documents/48061a284a160ac0ac2cf0f9/w/c644cc3b4da7b88269595615/e/a93945028fb359dbe8f015c8" target="_blank" rel="noopener">CAD portfolio</a></div>
       </article>
+    </div>
+
+    <h3 class="sub">Software</h3>
+    <div class="grid">
+      <article class="chip wide"><svg class="pulse"><rect x="1" y="1" width="calc(100% - 2px)" height="calc(100% - 2px)" rx="10"/></svg>
+        <div class="top"><div><h3>Harvest Radar</h3><p class="kind">AI farming assistant that reads a farm from orbit and tells the grower what to do today</p></div><span class="award">SpaceX / xAI track winner, DubHacks 2026</span></div>
+        <p>Pulls 41 live APIs into one place: Sentinel-2 imagery, NASA fire detections, weather, soil, and satellite tracking. Every new satellite pass over a farm is scored for crop health, yield, and harvest readiness per field, then turned into a morning plan and a route so no field gets neglected. Built in 36 hours at DubHacks.</p>
+        <div class="nums"><span><b>41</b>live APIs</span><span><b>10 m</b>per pixel from orbit</span><span><b>36 hrs</b>to build</span></div>
+        <p class="stack">JavaScript, Sentinel-2 L2A, NASA FIRMS, NASA POWER, Open-Meteo, CelesTrak</p>
+        <div class="links"><a href="https://ishaanmakam.github.io/harvest-radar/" target="_blank" rel="noopener">Open Harvest Radar</a><a href="https://github.com/ishaanmakam/harvest-radar" target="_blank" rel="noopener">Source</a></div>
+      </article>
 
       <article class="chip"><svg class="pulse"><rect x="1" y="1" width="calc(100% - 2px)" height="calc(100% - 2px)" rx="10"/></svg>
         <div class="top"><div><h3>Manifest</h3><p class="kind">Application tracker anyone can use</p></div></div>
@@ -226,7 +241,7 @@
 
       <article class="chip"><svg class="pulse"><rect x="1" y="1" width="calc(100% - 2px)" height="calc(100% - 2px)" rx="10"/></svg>
         <div class="top"><div><h3>Ishblendz</h3><p class="kind">My barbershop, since 2023</p></div></div>
-        <p>I taught myself to cut hair in 2021, starting with family and friends. Now Ishblendz has 100+ clients and I can't wait to continue at UW.</p>
+        <p>I taught myself to cut hair in 2021, starting with family and friends. Now Ishblendz has 100+ clients and I'm still cutting at UW.</p>
         <div class="nums"><span><b>100+</b>recurring clients</span><span><b>3 years</b>running</span></div>
       </article>
 
